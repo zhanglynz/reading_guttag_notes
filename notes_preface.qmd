@@ -1,0 +1,9 @@
+# Notes on **Preface**
+
+Chapters 1-11 cover
+
+- The basics of programming,
+- The Python 3 programming language,
+- Computational problem solving techniques,
+- Computational complexity, and
+- Using plots to present information.

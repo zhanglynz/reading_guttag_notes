@@ -1,0 +1,6 @@
+# Preface {.unnumbered}
+
+I take notes while reading John V. Guttag's book *Introduction to
+Computation and Programming Using Python*.
+
+

@@ -1,0 +1,26 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Reading notes on John V. Guttag's Book (2nd Edition)"
+  author: "Lingyun Zhang"
+  date: "29/06/2026"
+  chapters:
+    - index.qmd
+    - notes_preface.qmd
+    
+
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    toc: true
+    toc-depth: 3  
+  pdf:
+    documentclass: scrreprt
+
+
+

@@ -1,0 +1,22 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Reading notes on John V. Guttag’s Book (2nd Edition)",
+    "section": "",
+    "text": "Preface\nI take notes while reading John V. Guttag’s book Introduction to Computation and Programming Using Python.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "notes_preface.html",
+    "href": "notes_preface.html",
+    "title": "1  Notes on Preface",
+    "section": "",
+    "text": "Chapters 1-11 cover\n\nThe basics of programming,\nThe Python 3 programming language,\nComputational problem solving techniques,\nComputational complexity, and\nUsing plots to present information.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Notes on **Preface**</span>"
+    ]
+  }
+]
