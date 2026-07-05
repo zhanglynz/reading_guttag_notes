@@ -9,6 +9,10 @@ book:
   chapters:
     - index.qmd
     - notes_preface.qmd
+    - notes_ch1.qmd
+    - notes_ch2.qmd
+    - notes_ch3.qmd
+    - notes_ch4.qmd
     
 
 

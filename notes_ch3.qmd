@@ -1,0 +1,77 @@
+# Some simple numerical programs
+
+> exhaustive
+enumeration algorithms are often the most practical way to solve a problem
+>
+
+**Test**
+```{python}
+x = 4
+for j in range(x):
+    for i in range(x):
+        print(i)
+        x = 2
+```
+
+**Test**
+```{python}
+total = 0
+for c in '12345678':
+    total = total + int(c)
+print(total)
+```
+
+**Test**
+```{python}
+try:
+    print(int("."))
+except Exception as e:
+    print(f"An unexpected error occurred: {e}")
+
+try:
+    print(int(","))
+except Exception as e:
+    print(f"An unexpected error occurred: {e}")
+```
+
+> Finger exercise: Let s be a string that contains a sequence of decimal numbers
+separated by commas, e.g., s = '1.23,2.4,3.123'. Write a program that prints the
+sum of the numbers in s.
+>
+```{python}
+s = '1.23,2.4,3.123'
+the_sum = 0
+for st in s:
+    try:
+        a = int(st)
+    except:
+        a = 0
+    the_sum = the_sum + a
+print(f"the sum is: {the_sum}")
+```
+
+> The assignment statement `ans += step` is semantically equivalent to the more verbose
+code `ans = ans+step`. The operators `-=` and `*=` work similarly.
+>
+
+> Because it divides the search space in half at each step, it is called a **bisection search**.
+>
+
+**About Using Floats**
+
+> How many significant digits would we need to get an exact floating point representation
+of 0.1? An infinite number of digits! There do not exist integers sig and exp
+such that sig * 2-exp equals 0.1. So no matter how many bits Python (or any other
+language) chooses to use to represent floating point numbers, it will be able to
+represent only an approximation to 0.1.
+>
+
+> Does the difference between real and floating point numbers really matter?
+Most of the time, mercifully, it does not. There are few situations where 1.0 is an
+acceptable answer and 0.9999999999999999 is not. However, one thing that is almost
+always worth worrying about is tests for equality. As we have seen, **using `==`
+to compare two floating point values can produce a surprising result**. It is almost
+always more appropriate to ask whether two floating point values are close
+enough to each other, not whether they are identical. So, for example, it is better
+to write `abs(x-y) < 0.0001` rather than `x == y`.
+>

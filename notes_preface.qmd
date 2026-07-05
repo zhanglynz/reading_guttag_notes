@@ -2,8 +2,20 @@
 
 Chapters 1-11 cover
 
-- The basics of programming,
-- The Python 3 programming language,
-- Computational problem solving techniques,
+- The basics of programming
+- The Python 3 programming language
+- Computational problem solving techniques
 - Computational complexity, and
 - Using plots to present information.
+
+> We cover most of Python’s features, but the emphasis is on what one can do
+with a programming language, not on the language itself.
+>
+
+- Chapters 12-13 provide an introduction to optimization
+- Chapters 14-16 provide an introduction to stochastic programs
+- Chapters 15-24 are designed to provide a self-contained introduction to using computation to help understand data.
+
+> The book has three pervasive themes: systematic problem solving, the power of abstraction, 
+and computation as a way of thinking about the world.
+>

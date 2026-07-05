@@ -1,0 +1,116 @@
+# Introduction to Python
+
+Programming languages are different in terms of
+
+- Low-level versus high-level
+- General versus targeted to an application domain
+- Interpreted versus compiled
+
+> Python is a living language. Since its introduction by Guido von Rossum in 1990, 
+it has undergone many changes.
+>
+
+> A Python **program**, sometimes called a **script**, is a sequence of definitions and commands.
+>
+
+- Every **object** has a **type**
+- Types are either **scalar** or **non-scalar**.
+    - Scalar objects are indivisible.
+    - Non-scalar objects, for example strings, have internal structure.
+
+- Python has four types of scalar objects
+    - `int`
+    - `float`
+    - `bool`
+    - `None`
+
+- `i//j` is integer division    
+```{python}
+i = 16
+j = 5
+print(16 / 5, 16 // 5)
+```
+
+- `i**j` is i raised to the power j.
+```{python}
+i = 2
+j = 3
+print(i ** j)
+```
+
+- scientific notation
+```{python}
+print(1.6E3 == 1600)
+print(1.6E3 == 1600.0)
+```
+
+- In Python, **a variable is just a name**, nothing more.
+- An **assignment** statement associates the name to the left of the = symbol with the object denoted by the expression to the right of the =.
+- An object can have one, more than one, or no name associated with it.
+- In Python, variable names can contain uppercase and lowercase letters, digits
+(but they cannot start with a digit), and the special character _.
+- There are a small number of **reserved words** (sometimes called **keywords**) in Python
+that have built-in meanings and cannot be used as variable names. The reserved words
+in Python 3 are `and`, `as`, `assert`, `break`, `class`, `continue`, `def`, `del`, `elif`, `else`, `except`, `False`, `finally`, `for`, `from`, `global`, `if`, `import`, `in`, `is`, `lambda`, `nonlocal`, `None`, `not`, `or`, `pass`, `raise`, `return`, `True`, `try`, `while`, `with`, and `yield`.
+
+- Swap two numbers
+```{python}
+x, y = 2, 3
+print(x, y)
+x, y = y, x
+print(x, y)
+```
+
+**An exercise:**
+```{python}
+# Write a program that examines three variables—x, y, and z—and
+# prints the largest odd number among them. If none of them are odd, it should
+# print a message to that effect.
+
+def exercise_1(x, y, z):
+    indi_x = x % 2
+    indi_y = y % 2
+    indi_z = z % 2
+    if indi_x == 1:
+        the_max = x
+        if indi_y == 1 and y > the_max:
+            the_max = y
+        if indi_z == 1 and z > the_max:
+            the_max = z
+    elif indi_y == 1:
+        the_max = y
+        if indi_z == 1 and z > the_max:
+            the_max = z
+    elif indi_z == 1:
+        the_max = z
+    else:
+        the_max = None 
+    return the_max
+
+print(exercise_1(6, 9, 3))
+print(exercise_1(2, 4, 6))
+print(exercise_1(5, 8, 2))
+print(exercise_1(12, 16, 9))
+print(exercise_1(3, 5, 7))
+print(exercise_1(9, 1, 5))
+print(exercise_1(10, 15, 21))
+```
+
+- `str` can be written using either single or double quotes, e.g., 'abc' or "abc".
+- Strings are one of several sequence types in Python.
+    - The **length** of a string can be found using the `len` function.
+    - **Indexing** can be used to extract individual characters from a string. In Python,
+all indexing is zero-based. Negative numbers are used to index from the end of a
+string. For example, the value of `'abc'[-1]` is `'c'`.
+    - **Slicing** is used to extract substrings of arbitrary length. If `s` is a string, the expression `s[start:end]` denotes the substring of `s` that starts at index `start` and ends at index `end-1`.
+
+> For many years most programming languages used a standard called **ASCII** for
+the internal representation of characters. This standard included 128 characters.
+In recent years, there has been a shift to Unicode. The **Unicode** standard is a
+character coding system designed to support the digital processing and display of
+the written texts of all languages. The standard contains more than 120,000 different
+characters.
+>
+
+
+
